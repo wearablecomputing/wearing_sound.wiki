@@ -11,3 +11,13 @@ Black side non-conductive PES
 Silver plated side conductive PA
 63% PES, 37% PA
 https://statex.de/wp-content/uploads/2020/04/ShieldexCombiTex-preliminary_V.01.pdf
+* Velostat
+Packaging material made of carbon impregnated polymeric foil. Used for protection from electrostatic discharge (ESD). Its piezoresistive properties means it changes resistance with flexing or pressure. By 3M.
+* Karl Grimm copper thread
+High-flex 3981 7x1fach verseilt, Kupfer blank
+* Schoeller steel yarn
+Pressure and stretch sensitive yarn
+Inox/Polyester Standard 80/20 Nm 50/2
+* Bart Francis steel fibres
+MERiNOX wool rostfree steel fibers mix, pressure / stretch sensitive.
+80% Wool 20% Extra fine Steel fibres, Merino coarse micronage + Inox steel microfibers

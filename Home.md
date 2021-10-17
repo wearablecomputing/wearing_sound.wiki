@@ -2,4 +2,4 @@ Meet the materials https://github.com/federicoVisi/wearing_sound/wiki/Meet-the-M
 
 Meet the components https://github.com/federicoVisi/wearing_sound/wiki/Meet-the-Components
 
-Sensors database
+Sensors database https://github.com/federicoVisi/wearing_sound/wiki/Sensors-database

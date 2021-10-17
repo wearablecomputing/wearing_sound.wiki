@@ -1,0 +1,1 @@
+* Shieldex® Kassel R: Conductive woven fabric for general use. Corrosion proof copper-silver plated polyamide ripstop fabric. https://statex.de/wp-content/uploads/2020/04/ShieldexKassel_V.01.pdf

@@ -1,1 +1,2 @@
-![Textile switch made from three layers of fabric](Sensor database/2021_switch_greinke.jpg)
+This is a test
+![](https://github.com/federicoVisi/wearing_sound/raw/main/Sensor%20database/2021_switch_greinke.jpg)

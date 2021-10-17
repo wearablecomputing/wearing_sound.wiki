@@ -1,7 +1,7 @@
 
 **Local Electronic shops**
-Segor http://www.segor.de/#/, Berlin-Charlottenburg
-Conrad https://www.conrad.de, Berlin-Kreuzberg
+* Segor http://www.segor.de/#/, Berlin-Charlottenburg
+* Conrad https://www.conrad.de, Berlin-Kreuzberg
 
 **Local Haberdashery & Art/Crafts Supply**
 Hobbyshop Rüther https://www.hobbyshop.de, Berlin-Schöneberg

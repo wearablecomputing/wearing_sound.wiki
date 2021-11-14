@@ -1,5 +1,3 @@
-Meet the materials https://github.com/federicoVisi/wearing_sound/wiki/Meet-the-Materials
+Check the categories in the menu on the right. Some of these are work-in-progress, but slides and worksheets (as used in the sessions) can be found here.
 
-Meet the components https://github.com/federicoVisi/wearing_sound/wiki/Meet-the-Components
-
-Sensors database https://github.com/federicoVisi/wearing_sound/wiki/Sensors-database
+If there is information missing or you can not find it anywhere 👀, do let me know.

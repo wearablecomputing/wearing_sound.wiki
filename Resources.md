@@ -39,7 +39,7 @@
 * CuPro-Cote® PAINT, LessEMF, http://www.lessemf.com/292.html (U.S.)
 
 
-## _**Learning & tutorials on the web **_
+## _**Learning & tutorials on the web**_
 
 ### **E-textiles & Crafts:**
 
@@ -49,14 +49,14 @@ Most comprehensive, including many material, code and hardware resources:
 **How-to-etextiles videos:**
 * Instructables: https://www.instructables.com/id/How-To-videos-for-eTextiles-soft-circuits-and-we/
 
-**Fabricademy: **
+**Fabricademy:**
 * eTextiles + Wearables I, Slides Liza Stark (The Soft Circuiteer): http://thesoftcircuiteer.net/fabricademy-etextiles-wearables-i/
 
-### **Intro electronics: **
+### **Intro electronics:**
 * Sparkfun: Tutorials covering a range of stuff, including the basics of electricity and electronics https://learn.sparkfun.com/tutorials/where-do-i-start/all
 * Makerspaces: Overview components and tools https://www.makerspaces.com/basic-electronics/
 
-### **Arduino: **
+### **Arduino:**
 * Arduino tutorial page linked to different directions of learning (e.g. example projects, Arduino foundations etc) https://www.arduino.cc/en/Tutorial/HomePage
 
 

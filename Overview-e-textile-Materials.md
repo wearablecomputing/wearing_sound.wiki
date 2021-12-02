@@ -3,8 +3,10 @@
 ***
 
 
-* Shieldex® Technik-tex P130+B, Silver plated knitted fabric, 78% Polyamide + 22 % Elastomer , 99% Pure Silver
-double stretch direction, https://statex.de/wp-content/uploads/2020/03/ShieldexTechniktexP130B_V.10.pdf
+* Shieldex® Technik-tex P130+B
+![](https://user-images.githubusercontent.com/91802955/144410708-33f266f5-c288-48c6-a731-d1772bfd37bc.png)
+Silver plated knitted fabric, 78% Polyamide + 22 % Elastomer , 99% Pure Silver
+double stretch direction, https://www.shieldex.de/products/shieldex-technik-tex-p130-b/
 * Shieldex® Tüll
 ![](https://user-images.githubusercontent.com/91802955/144409667-c13fe999-0619-454f-97dd-7112e3f085b4.png)
 Conductive knitted fabric for general use. Antibacterial, Antiodor, Fungicidal. Knitted silver plated nylon fabric 100 % Nylon, 99 % Pure Silver, https://www.shieldex.de/products/shieldex-tuell/

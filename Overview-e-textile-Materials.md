@@ -1,6 +1,6 @@
 * Shieldex® Kassel R
 ![](https://user-images.githubusercontent.com/91802955/144424570-1b24e3d0-4231-46f6-892b-470555bb2138.png)
-Conductive woven fabric for general use. Corrosion proof copper-silver plated polyamide ripstop fabric. 
+Conductive woven fabric for general use. Corrosion proof copper-silver plated polyamide ripstop fabric.<br>
 Data sheet: https://www.shieldex.de/wp-content/uploads/2021/05/F-Datasheet-Shieldex-Kassel-RS-V06-1.pdf
 
 ***
@@ -9,7 +9,7 @@ Data sheet: https://www.shieldex.de/wp-content/uploads/2021/05/F-Datasheet-Shiel
 * Shieldex® Technik-tex P130+B
 ![](https://user-images.githubusercontent.com/91802955/144410708-33f266f5-c288-48c6-a731-d1772bfd37bc.png)
 Silver plated knitted fabric, 78% Polyamide + 22 % Elastomer , 99% Pure Silver
-double stretch direction
+double stretch direction.
 Data sheet: https://www.shieldex.de/wp-content/uploads/2021/05/F-Datasheet-Shieldex-Technik-tex-P130-B-V12-1.pdf
 * Shieldex® Tüll
 ![](https://user-images.githubusercontent.com/91802955/144409667-c13fe999-0619-454f-97dd-7112e3f085b4.png)

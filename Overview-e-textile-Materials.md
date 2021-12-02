@@ -5,16 +5,20 @@
 
 * Shieldex® Technik-tex P130+B, Silver plated knitted fabric, 78% Polyamide + 22 % Elastomer , 99% Pure Silver
 double stretch direction, https://statex.de/wp-content/uploads/2020/03/ShieldexTechniktexP130B_V.10.pdf
-* Shieldex® Tüll, Conductive knitted fabric for general use. Antibacterial, Antiodor, Fungicidal. Knitted silver plated nylon fabric 100 % Nylon, 99 % Pure Silver, https://statex.de/wp-content/uploads/2020/03/ShieldexTuell_145_V.02.pdf
+* Shieldex® Tüll
+![](https://user-images.githubusercontent.com/91802955/144409667-c13fe999-0619-454f-97dd-7112e3f085b4.png)
+Conductive knitted fabric for general use. Antibacterial, Antiodor, Fungicidal. Knitted silver plated nylon fabric 100 % Nylon, 99 % Pure Silver, https://www.shieldex.de/products/shieldex-tuell/
 * Shieldex® Balingen
+![](https://user-images.githubusercontent.com/91802955/144409193-c782ee9f-eb38-496c-9df9-1fe71d9aa5c0.png)
 Conductive knitted fabric for general use. Excellent thermal conductivity. Silver plated knitted fabric. 100% Polyamide, 99% Pure Silver
-https://statex.de/wp-content/uploads/2020/03/ShieldexBalingen_V.06.pdf
+https://www.shieldex.de/products/shieldex-balingen/
 * Shieldex® CombiTex
+![](https://user-images.githubusercontent.com/91802955/144409223-dd813491-34cc-4675-b825-4c8cf59e52aa.png)
 Double sided knitted fabric
 Black side non-conductive PES
 Silver plated side conductive PA
 63% PES, 37% PA
-https://statex.de/wp-content/uploads/2020/04/ShieldexCombiTex-preliminary_V.01.pdf
+
 * Velostat
 ![](https://user-images.githubusercontent.com/91802955/144406224-7b48253b-e7ef-4ab6-b5dd-05e9bbf33f04.png)
 Packaging material made of carbon impregnated polymeric foil. Used for protection from electrostatic discharge (ESD). Its piezoresistive properties means it changes resistance with flexing or pressure. By 3M.

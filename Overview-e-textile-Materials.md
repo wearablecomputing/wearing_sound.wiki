@@ -16,6 +16,7 @@ Silver plated side conductive PA
 63% PES, 37% PA
 https://statex.de/wp-content/uploads/2020/04/ShieldexCombiTex-preliminary_V.01.pdf
 * Velostat
+/Users/wearablecomputing/Desktop/Wearing Sound Seminar/Etextiles/githubimages/velostat.png
 Packaging material made of carbon impregnated polymeric foil. Used for protection from electrostatic discharge (ESD). Its piezoresistive properties means it changes resistance with flexing or pressure. By 3M.
 * Karl Grimm copper thread
 High-flex 3981 7x1fach verseilt, Kupfer blank

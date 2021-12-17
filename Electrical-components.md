@@ -23,3 +23,5 @@ Jumper wires are simply wires that have connector pins at each end, allowing the
 ***
 ## Breadboard
 Great having all these components, but how to stick them together? That’s what a breadboard is for - simple and quick prototyping to test if your circuit works. Breadboards have a standardised layout of connections (see below right). 
+
+![](https://cdn-shop.adafruit.com/970x728/64-00.jpg)

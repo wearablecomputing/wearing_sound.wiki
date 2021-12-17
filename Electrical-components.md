@@ -8,8 +8,12 @@ Resistors are electronic components which have a specific, never-changing electr
 Batteries are a collection of one or more cells whose chemical reactions create a flow of electrons in a circuit. All batteries are made up of three basic components: an anode (the ‘-’ side), a cathode (the ‘+’ side), and some kind of electrolyte (a substance that chemically reacts with the anode and cathode).
 When the anode and cathode of a battery is connected to a circuit, a chemical reaction takes place between the anode and the electrolyte. This reaction causes electrons to flow through the circuit and back into the cathode where another chemical reaction takes place. When the material in the cathode or anode is consumed or no longer able to be used in the reaction, the battery is unable to produce electricity. At that point, your battery is “dead.”
 ***
+
 ## Crocodile leads
 A crocodile clip (also alligator clip) is a sprung metal clip with long, serrated jaws which is used for creating a temporary electrical connection. It gets its name from the resemblance of its jaws to that of an alligator’s or crocodile’s. It is very useful when working with e-textiles, as textile components do not have standardised connection points. A crocodile clip can be easily clipped to a fabric.
+
+https://redfernelectronics.co.uk/wp-content/uploads/2016/07/Croc-Leads-12x240mm.jpg
+
 ***
 ## Jumper wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards (see next page) and other prototyping tools in order to make it easy to change a circuit as needed.

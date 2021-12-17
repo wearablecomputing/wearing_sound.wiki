@@ -17,6 +17,9 @@ A crocodile clip (also alligator clip) is a sprung metal clip with long, serrate
 ***
 ## Jumper wires
 Jumper wires are simply wires that have connector pins at each end, allowing them to be used to connect two points to each other without soldering. Jumper wires are typically used with breadboards (see next page) and other prototyping tools in order to make it easy to change a circuit as needed.
+
+![a few jumper wires](https://upload.wikimedia.org/wikipedia/commons/5/5c/A_few_Jumper_Wires.jpg)
+
 ***
 ## Breadboard
 Great having all these components, but how to stick them together? That’s what a breadboard is for - simple and quick prototyping to test if your circuit works. Breadboards have a standardised layout of connections (see below right). 

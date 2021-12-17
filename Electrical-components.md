@@ -12,7 +12,7 @@ When the anode and cathode of a battery is connected to a circuit, a chemical re
 ## Crocodile leads
 A crocodile clip (also alligator clip) is a sprung metal clip with long, serrated jaws which is used for creating a temporary electrical connection. It gets its name from the resemblance of its jaws to that of an alligator’s or crocodile’s. It is very useful when working with e-textiles, as textile components do not have standardised connection points. A crocodile clip can be easily clipped to a fabric.
 
-https://redfernelectronics.co.uk/wp-content/uploads/2016/07/Croc-Leads-12x240mm.jpg
+![a bundle of crocodile leads](https://redfernelectronics.co.uk/wp-content/uploads/2016/07/Croc-Leads-12x240mm.jpg)
 
 ***
 ## Jumper wires

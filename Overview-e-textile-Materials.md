@@ -26,11 +26,13 @@ Black side non-conductive PES
 Silver plated side conductive PA
 63% PES, 37% PA
 
+# Other sheet materials
+
 ### Velostat
 ![](https://user-images.githubusercontent.com/91802955/144406224-7b48253b-e7ef-4ab6-b5dd-05e9bbf33f04.png)
 Packaging material made of carbon impregnated polymeric foil. Used for protection from electrostatic discharge (ESD). Its piezoresistive properties means it changes resistance with flexing or pressure. By 3M.
 
-# Yarns and Threads
+# Yarns and threads
 ### Karl Grimm copper thread
 High-flex 3981 7x1fach verseilt, Kupfer blank
 ### Schoeller steel yarn

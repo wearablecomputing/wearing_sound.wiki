@@ -60,17 +60,7 @@ Most comprehensive, including many material, code and hardware resources:
 * Arduino tutorial page linked to different directions of learning (e.g. example projects, Arduino foundations etc) https://www.arduino.cc/en/Tutorial/HomePage
 
 
-### _**Literature Theory/Context**_
 
-Unfortunately there isn’t a lot of critical literature on e-textiles and wearables. But it is an active research area and new books come out regularly. Here some pointers for more design based books with some criticality:
-
-* Ryan, S. E. (2014). Garments of Paradise: wearable discourses in the digital age. Cambridge: The MIT Press. 
-
-* Cork, C. R. (2015). Conductive fibres for electronic textiles. In Electronic Textiles: Smart Fabrics and Wearable Technology (1st Edition, pp. 3–20). 
-
-* Schwartzman, M. (2011). See Yourself Sensing: Redefining Human Perception. London: Black Dog Publishing Limited.
-
-* Sennett, R. (2008). The Craftsman. London: Allen Lane.
 
 
 

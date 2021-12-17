@@ -1,5 +1,7 @@
 ## Resistors
 Resistors are electronic components which have a specific, never-changing electrical resistance. The resistor’s resistance limits the flow of electrons through a circuit. Resistors are the most ubiquitous of electronic components. They are a critical piece in just about every circuit.
+![Photo of electrical resistors with different colour codes](https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Electronic-Axial-Lead-Resistors-Array.jpg/1024px-Electronic-Axial-Lead-Resistors-Array.jpg)
+
 ***
 ## Batteries 
 Batteries are a collection of one or more cells whose chemical reactions create a flow of electrons in a circuit. All batteries are made up of three basic components: an anode (the ‘-’ side), a cathode (the ‘+’ side), and some kind of electrolyte (a substance that chemically reacts with the anode and cathode).

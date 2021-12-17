@@ -8,4 +8,6 @@ Even simple weaving frames allow a large range of complex weaving shapes and pat
 
 ## Knitting
 
+* We use this small tube knitting machine (Strickmühle) for making "sausage" stretch sensors. It is like a Strickliesl with a crank. We have two of those available to borrow. https://www.naehwelt-flach.de/prym-strickmuehle-mini-pflaumenblau.html?listtype=search&searchparam=Prym%20Strickm%C3%BChle%20Mini
+
 ## Stitching

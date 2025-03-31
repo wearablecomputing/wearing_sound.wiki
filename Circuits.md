@@ -6,6 +6,6 @@
 
 ![](https://raw.githubusercontent.com/federicoVisi/wearing_sound/main/Wiki%20image%20database/circuits/voltage_divider_step-by-step_02.jpg)
 
-## Arduino Voltage Divider Calculator
+## Arduino voltage divider calculator
 
 https://3roam.com/arduino-voltage-divider-calculator/

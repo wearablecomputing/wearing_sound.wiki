@@ -8,4 +8,4 @@
 
 ## Arduino voltage divider calculator
 
-https://3roam.com/arduino-voltage-divider-calculator/
+https://ohmslawcalculator.com/voltage-divider-calculator
